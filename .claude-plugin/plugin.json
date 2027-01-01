@@ -1,0 +1,15 @@
+{
+  "name": "go-refactor",
+  "displayName": "Go Refactor",
+  "version": "0.1.0",
+  "description": "Guarded, metrics-driven refactoring for Go: CRAP scores and churn to choose targets, mutation testing to prove the safety net, and hooks that keep tests and production edits in separate phases.",
+  "author": {
+    "name": "John Mackenzie",
+    "email": "john.mackenzie91@yahoo.co.uk",
+    "url": "https://github.com/johnmackenzie91"
+  },
+  "homepage": "https://github.com/johnmackenzie91/refactor-go",
+  "repository": "https://github.com/johnmackenzie91/refactor-go",
+  "license": "MIT",
+  "keywords": ["go", "golang", "refactoring", "crap", "mutation-testing", "gremlins", "code-quality"]
+}

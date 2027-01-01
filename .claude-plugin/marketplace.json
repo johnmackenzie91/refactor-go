@@ -1,0 +1,18 @@
+{
+  "name": "johnmackenzie91",
+  "owner": {
+    "name": "John Mackenzie",
+    "url": "https://github.com/johnmackenzie91"
+  },
+  "metadata": {
+    "description": "Claude Code plugins by John Mackenzie."
+  },
+  "plugins": [
+    {
+      "name": "go-refactor",
+      "source": "./",
+      "description": "Guarded, metrics-driven refactoring for Go: CRAP scores and churn to choose targets, mutation testing to prove the safety net, and hooks that keep tests and production edits in separate phases.",
+      "category": "development"
+    }
+  ]
+}
